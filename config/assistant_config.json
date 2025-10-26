@@ -1,0 +1,53 @@
+{
+  "openai_api": {
+    "model": "dall-e-3",
+    "default_size": "1024x1024",
+    "default_quality": "standard",
+    "max_tokens": 1000,
+    "temperature": 0.7
+  },
+  "color_analysis": {
+    "default_n_colors": 5,
+    "color_space": "lab",
+    "harmony_weight": 0.6,
+    "emotion_weight": 0.4,
+    "accessibility_compliance": "WCAG_AA"
+  },
+  "image_processing": {
+    "patch_size": 256,
+    "batch_size": 16,
+    "max_image_size": 2048,
+    "supported_formats": ["jpg", "jpeg", "png", "bmp", "tiff"]
+  },
+  "machine_learning": {
+    "emotion_model_path": "models/emotion_analyzer.h5",
+    "style_model_path": "models/style_classifier.h5",
+    "clustering_algorithm": "kmeans",
+    "feature_extraction": "vgg16"
+  },
+  "database": {
+    "palette_db_path": "data/palettes.db",
+    "user_history_path": "data/user_history.json",
+    "max_palettes": 10000,
+    "backup_frequency": "daily"
+  },
+  "ui": {
+    "theme": "modern",
+    "default_palette_size": 5,
+    "max_recent_palettes": 20,
+    "auto_save": true,
+    "export_formats": ["json", "css", "ase", "png"]
+  },
+  "ethics": {
+    "bias_detection_threshold": 0.1,
+    "accessibility_minimum": "WCAG_AA",
+    "emotion_manipulation_limit": 0.3,
+    "transparency_required": true
+  },
+  "performance": {
+    "cache_enabled": true,
+    "cache_size_mb": 100,
+    "parallel_processing": true,
+    "max_workers": 4
+  }
+}
